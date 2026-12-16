@@ -6,10 +6,10 @@
 <p>Satu perangkat, tanpa laptop. Android internals, rendering canvas, dan pipeline media. Kode yang harus tahan di tempat keras sebelum dianggap selesai.</p>
 
 <p>
-<a href="https://ilham311.github.io"><img src="https://img.shields.io/badge/situs-ilham311.github.io-6f77d9?style=flat-square" alt="situs"></a>
-<a href="https://ilham311.github.io/cv/"><img src="https://img.shields.io/badge/cv-baca-444?style=flat-square" alt="cv"></a>
-<a href="https://ilham311.github.io/tulisan/"><img src="https://img.shields.io/badge/tulisan-arsip-444?style=flat-square" alt="tulisan"></a>
-<a href="https://ilham311.github.io/kontak/"><img src="https://img.shields.io/badge/kontak-hubungi-444?style=flat-square" alt="kontak"></a>
+<a href="https://ilham311.github.io"><b>situs</b></a> &nbsp;·&nbsp;
+<a href="https://ilham311.github.io/cv/"><b>cv</b></a> &nbsp;·&nbsp;
+<a href="https://ilham311.github.io/tulisan/"><b>tulisan</b></a> &nbsp;·&nbsp;
+<a href="https://ilham311.github.io/kontak/"><b>kontak</b></a>
 </p>
 
 </div>
