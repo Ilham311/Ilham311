@@ -1,39 +1,71 @@
-# Ilham
+<div align="center">
+<table>
+<tr><td>
 
-Saya menulis perangkat lunak dari Termux di Android. Tidak ada laptop di meja kerja, jadi semua yang ada di sini harus bisa dibangun, dijalankan, dan didiagnosis di satu perangkat. Repo di bawah lahir dari masalah yang tidak selesai oleh pustaka yang ada: generator tulisan tangan yang tetap terbaca sebagai font, modul prop sensori yang merusak HP orang, pemotong video yang memotong di tengah kalimat.
+### Ilham
 
----
+Menulis perangkat lunak dari Termux di Android. Satu perangkat, tanpa laptop. Fokus di batas antara sistem operasi dan aplikasi: modul root yang tidak boleh merusak HP, rendering yang harus lolos uji mata, pipeline media yang harus selesai tanpa kursi kerja.
 
-### Proyek yang paling saya kerjakan
+**[nulis](https://github.com/Ilham311/nulis)** &middot; **[clipper-studio](https://github.com/Ilham311/clipper-studio)** &middot; **[KaiReborn](https://github.com/Ilham311/KaiReborn)**
 
-**[nulis](https://github.com/Ilham311/nulis)** — tulisan tangan yang tidak berkedip. Setiap kemunculan huruf adalah bentuk sendiri: lebar, kemiringan, lengkung, tekanan tinta. Tinta jadi kerapatan yang meresap ke serat kertas, bukan cat rata. Halaman ditutup lapisan kamera: rotasi, perspektif, noise sensor, vignette. TypeScript, berjalan di peramban tanpa server. Ada 56 tes dan enam preset kertas.
+[CV lengkap](https://ilham311.github.io/cv/) &middot; [Tulisan](https://ilham311.github.io) &middot; [Kontak](https://ilham311.github.io/kontak/)
 
-**[clipper-studio](https://github.com/Ilham311/clipper-studio)** — pemotong video panjang jadi klip vertikal. Satu mesin, tiga permukaan: studio web, bot Telegram, CLI. faster-whisper untuk timestamp per kata, diarisasi pembicara, pelacak wajah yang bergerak halus bukan melompat, caption karaoke ASS, dan setiap render diukur ulang lalu dikoreksi ke −14 LUFS tanpa render kedua.
+</td></tr>
+</table>
+</div>
 
-**[KaiReborn](https://github.com/Ilham311/KaiReborn)** — pengganti modul `sensitive_props` yang tidak merusak. Tujuh aturan desain: jangan pernah membuat prop yang tidak ada, hapus sebelum tulis, baca balik setiap tulisan, tanpa remount, tanpa `rm`, tiga boot gagal berarti mati sendiri dan jelaskan. Sertakan aplikasi audit yang hanya membaca. Semua klaim kegagalan versi lama tercatat di `docs/EVIDENCE.md`.
-
----
-
-### Android
-
-**[COPG-VD](https://github.com/Ilham311/COPG-VD)** — hook identitas perangkat global, sampai ke aplikasi sistem.
-
-**[DeviceSpoofLab-Magisk](https://github.com/Ilham311/DeviceSpoofLab-Magisk)** — modul Magisk untuk memalsukan properti perangkat pada HP yang sudah di-root.
-
-**[Suppe](https://github.com/Ilham311/Suppe)** — modul Xposed yang mematikan verifikasi SSL dan pinning.
-
-**[MinMinGuard-next](https://github.com/Ilham311/MinMinGuard-next)** — penerus pemblokir iklan MinMinGuard.
+| | |
+|---|---|
+| **Sekarang** | Membangun dan memelihara tiga proyek aktif di Android: generator tulisan tangan, pemotong video vertikal, modul root non-destruktif. |
+| **Bahasa** | Rust &middot; Go &middot; TypeScript &middot; Python &middot; Java &middot; Shell |
+| **Bidang** | Android internals &middot; Magisk &middot; KernelSU &middot; Xposed &middot; Frida &middot; Canvas rendering &middot; ffmpeg &middot; MTProto |
+| **Alat** | Termux di aarch64, CI lewat GitHub Actions, `rg`, editor terminal |
+| **Sejak** | GitHub 2024 |
 
 ---
 
-### Yang saya pakai sehari-hari
+### Karya utama
 
-Rust, Go, TypeScript, Python, Java. Android internals dan manajemen root, Magisk, KernelSU, Xposed, Frida, Rust di Termux. Rendering canvas, parsing HTML, ffmpeg, MTProto.
+### 01 &nbsp; [nulis](https://github.com/Ilham311/nulis)
 
-### Tulisan
+Generator tulisan tangan yang berhenti terlihat sebagai font. Tiap huruf mendapat bentuk sendiri lewat warp medan noise; tinta dirender sebagai kerapatan yang meresap ke serat kertas; halaman ditutup lapisan kamera (rotasi, perspektif, noise sensor, vignette). Berjalan penuh di peramban, tanpa server.
+`TypeScript` `React` `Vite` `Canvas` `56 tes` `6 preset kertas`
 
-Catatan teknis yang lebih panjang dari satu baris komentar ada di [ilham311.github.io](https://ilham311.github.io).
+### 02 &nbsp; [clipper-studio](https://github.com/Ilham311/clipper-studio)
 
-### Kontak
+Pemotong video panjang jadi klip vertikal siap posting. Satu mesin, tiga permukaan: studio web, bot Telegram, CLI. Transkrip per kata dengan faster-whisper, diarisasi pembicara, pelacak wajah `SmoothedCameraman`, caption karaoke ASS, potong jeda mati, dan koreksi loudness ke -14 LUFS tanpa render ulang.
+`Python` `FastAPI` `SQLite queue` `ffmpeg` `pyannote`
 
-Issue di repo yang relevan. Repo yang punya `SECURITY.md` menerima laporan lewat jalur itu.
+### 03 &nbsp; [KaiReborn](https://github.com/Ilham311/KaiReborn)
+
+Pengganti modul `sensitive_props` yang tidak merusak. Tujuh aturan desain yang tertulis di README: jangan buat prop yang tidak ada, hapus sebelum tulis, baca balik setiap tulisan, tanpa remount, tanpa `rm` di `/data/system`, tiga boot gagal berarti mati sendiri, batch `resetprop`. Sertakan aplikasi audit yang hanya membaca.
+`Shell` `Java` `Magisk` `KernelSU` `APatch`
+
+---
+
+### Kontribusi ke repo lain
+
+Di bawah ini bukan proyek saya. Saya memelihara salinan atau menambal bagian yang tidak lagi jalan di target modern.
+
+| Repo | Upstream | Yang saya kerjakan |
+|---|---|---|
+| [teledrive](https://github.com/Ilham311/teledrive) | herliansyah | Pengerjaan ulang Telegram MTProto sebagai object store: satu binary Go, dashboard web tanpa build, upload chunk resumable, streaming HTTP 206. |
+| [Suppe](https://github.com/Ilham311/Suppe) | chaoscalm | Modul Xposed pinning bypass, tambahan target modern. |
+| [COPG-VD](https://github.com/Ilham311/COPG-VD) | VD171 | Hook identitas perangkat global, penambalan untuk aplikasi sistem. |
+
+---
+
+### Tulisan terpilih
+
+<ul>
+<li><a href="https://ilham311.github.io/2026/12/16/mengapa-nulis-tidak-memakai-font.html">Mengapa nulis tidak memakai font</a> <span aria-hidden="true">·</span> enam penyebab generator tulisan tangan terlihat palsu, diurutkan menurut dampaknya.</li>
+<li><a href="https://ilham311.github.io/2026/12/15/driven-from-termux.html">Mengapa semua kode saya lahir di Termux</a> <span aria-hidden="true">·</span> batasan satu perangkat dan bentuk kode yang dihasilkannya.</li>
+</ul>
+
+---
+
+<div align="center">
+
+<sub>Semua proyek di halaman ini bisa dibuka dan dicek. <a href="https://ilham311.github.io/kontak/">Hubungi lewat halaman kontak</a> untuk urusan yang tidak cocok jadi issue publik.</sub>
+
+</div>
